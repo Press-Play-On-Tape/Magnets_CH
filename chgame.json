@@ -1,0 +1,16 @@
+{
+  "id": "magnets",
+  "title": "MAGNETS",
+  "author": "Press Play On Tape",
+  "version": "1.0.0",
+  "description": "Fill the board with magnets and blanks. The numbers count the plus and minus poles in each row and column, and no two like poles may touch. Three sizes, easy and hard.",
+  "genre": "Puzzle",
+  "cartImage": "docs/cart.png",
+  "buttons": [
+    {"control": "D-pad", "action": "Move; down from the last row goes to the menu"},
+    {"control": "A", "action": "Turn the magnet: - +, + -, empty; choose"},
+    {"control": "B", "action": "A neutral tile, or empty again; back"},
+    {"control": "START / SELECT", "action": "The menu: clear, hint, solve, exit"},
+    {"control": "START (hold 3 s)", "action": "Back to the game menu"}
+  ]
+}

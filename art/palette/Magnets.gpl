@@ -1,0 +1,20 @@
+GIMP Palette
+Name: Magnets
+Columns: 4
+#
+  0   0   0	00 black
+ 17  17  51	01 night
+ 34  34  85	02 navy
+ 68  68 102	03 slate
+136 136 170	04 steel
+187 187 204	05 silver
+255 255 255	06 white
+136  17  17	07 dark red
+238  34  51	08 red
+255 136 136	09 pink
+  0  34 136	10 dark blue
+ 17 102 221	11 blue
+119 204 255	12 sky
+255 221  51	13 yellow
+255 136  34	14 orange
+255   0 255	15 clear
